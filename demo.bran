@@ -1,0 +1,59 @@
+{
+  "kind": "bran:v1",
+  "exportedAt": "2025-11-18T02:36:05.837Z",
+  "scenario": {
+    "id": "demo",
+    "name": "Demo Branching",
+    "description": "Ejemplo mínimo",
+    "initialSceneId": "uno",
+    "scenes": {
+      "uno": {
+        "id": "uno",
+        "title": "Nueva escena",
+        "media": {
+          "type": "image",
+          "assetId": "/uploads/d9c9f775-7018-469e-82ef-38a8057d4410.JPG"
+        },
+        "prompt": "¿Qué haces?",
+        "choices": [
+          {
+            "id": "2a6d3158-7f89-4893-b913-27cefd518da9",
+            "label": "Opción",
+            "nextSceneId": null,
+            "scoreDelta": 0
+          },
+          {
+            "id": "b87eefc1-01b7-48b7-a480-e1b40eec75f6",
+            "label": "Opción",
+            "nextSceneId": null,
+            "scoreDelta": 0
+          },
+          {
+            "id": "36c8b8e8-8eab-4d59-8fdf-cea4140cdb7f",
+            "label": "Opción",
+            "nextSceneId": null,
+            "scoreDelta": 0
+          }
+        ],
+        "end": false,
+        "overlays": [
+          {
+            "id": "7bdaef8e-975a-4451-b472-55bcd5889744",
+            "kind": "text",
+            "x": 0.1,
+            "y": 0.05427310787435133,
+            "w": 0.2308299068557523,
+            "h": 0.16572689212564867,
+            "text": "TEXTO EJEMPLO",
+            "fill": "#dd1d1d",
+            "stroke": "#111827",
+            "strokeWidth": 17,
+            "opacity": 1,
+            "fontSize": 24
+          }
+        ]
+      }
+    },
+    "version": "0.1"
+  }
+}

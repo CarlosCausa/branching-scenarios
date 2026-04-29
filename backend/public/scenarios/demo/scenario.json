@@ -1,0 +1,75 @@
+{
+  "id": "demo",
+  "name": "Yesica 1",
+  "description": "Ejemplo mínimo",
+  "initialSceneId": "uno",
+  "scenes": {
+    "uno": {
+      "id": "uno",
+      "title": "inicio del branchis",
+      "media": {
+        "type": "video",
+        "assetId": "/uploads/42ec6f24-f317-4d49-8fcc-abda7d86b8e7.mp4"
+      },
+      "prompt": "llega un clinte y dice lpo qie dice el video qiue hjase?\n",
+      "choices": [
+        {
+          "id": "fcb29aae-cf05-46b9-a6e2-adb4890572cb",
+          "label": "lo mando pa otro almacen",
+          "nextSceneId": "dos",
+          "scoreDelta": 1,
+          "feedback": null
+        },
+        {
+          "id": "ad7ceef6-30ab-4e6f-bec2-2d0814dc3482",
+          "label": "le digo buenos dias",
+          "nextSceneId": "dos",
+          "scoreDelta": 3,
+          "feedback": null
+        },
+        {
+          "id": "5b00a565-2592-42b3-ad07-1d6f0d7d2d25",
+          "label": "hola bienos que esta estbauscamdo mellamo",
+          "nextSceneId": "uno",
+          "scoreDelta": 5,
+          "feedback": null
+        }
+      ],
+      "end": false
+    },
+    "dos": {
+      "id": "dos",
+      "title": "Nueva escena",
+      "media": {
+        "type": "video",
+        "assetId": "/uploads/397d0276-1f17-4436-a6cf-8fd93687e7f2.mp4"
+      },
+      "prompt": "como me manda pa otro?",
+      "choices": [
+        {
+          "id": "d5736d3a-f60c-47f2-86a7-01cd1dfaf0f4",
+          "label": "holi",
+          "nextSceneId": null,
+          "scoreDelta": 2,
+          "feedback": null
+        },
+        {
+          "id": "2c3de30a-c8bd-411b-bae3-5246bc0aaaf4",
+          "label": "re holi",
+          "nextSceneId": null,
+          "scoreDelta": 2,
+          "feedback": null
+        },
+        {
+          "id": "4b21cfd3-004f-4d58-a93a-6db2ed32cf4b",
+          "label": "holiooo",
+          "nextSceneId": null,
+          "scoreDelta": 4,
+          "feedback": null
+        }
+      ],
+      "end": true
+    }
+  },
+  "version": "0.1"
+}

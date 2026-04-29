@@ -1,0 +1,482 @@
+.grid-choices{
+  margin-top: 14px;
+  gap: 12px;
+}
+
+.choice-btn{
+  justify-content: center;
+  padding: 12px 14px;
+  border-radius: 14px;
+  font-size: .9rem;
+  font-weight: 700;
+  background: #fff;
+}
+
+.choice-btn:hover{
+  transform: translateY(-1px);
+}
+
+.choice-btn:active{
+  transform: translateY(0px);
+}
+
+
+
+.choice-btn.ghost{
+  background: #f8fafc;
+}
+
+
+
+.choice-btn.primary{
+  background:linear-gradient(
+    180deg,
+    #243f66 0%,
+    #1f3556 100%
+  );
+  color:#ffffff;
+  border-color:transparent;
+}
+
+
+
+
+
+
+
+
+:root{
+  --bg:#f3f4f6;
+  --panel:#ffffff;
+  --text:#111827;
+  --muted:#6b7280;
+  --primary:#1f3a5f;
+  --primary-dark:#162a44;
+  --accent:#10b981;
+  --danger:#ef4444;
+  --border:#e5e7eb;
+  --radius:12px;
+  --shadow:0 1px 2px rgba(15,23,42,.08), 0 4px 14px rgba(15,23,42,.10);
+  --font:system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:var(--font);
+  line-height:1.45;
+}
+
+/* ───────────────────────────────── PLAYER ─────────────────────────────────── */
+
+.container{
+  max-width:1100px;
+  margin:20px auto;
+  padding:0 16px;
+}
+
+.card{
+  background:var(--panel);
+  border-radius:var(--radius);
+  border:1px solid var(--border);
+  box-shadow:var(--shadow);
+  padding:16px;
+}
+
+.header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:12px;
+}
+
+.small{font-size:.8rem;color:var(--muted)}
+.muted{color:var(--muted);font-size:.82rem}
+
+/* botones base */
+
+.btn{
+  appearance:none;
+  border:1px solid var(--border);
+  background:#fff;
+  padding:6px 10px;
+  border-radius:999px;
+  cursor:pointer;
+  font-size:.8rem;
+  font-weight:600;
+  display:inline-flex;
+  align-items:center;
+  gap:4px;
+  transition:background .15s, box-shadow .15s, transform .05s;
+}
+
+.btn:hover{
+  box-shadow:0 1px 4px rgba(15,23,42,.16);
+}
+
+.btn:active{
+  transform:translateY(1px);
+}
+
+.btn-primary{
+  background:var(--primary);
+  color:#fff;
+  border-color:var(--primary);
+}
+
+.btn-primary:hover{
+  background:var(--primary-dark);
+  border-color:var(--primary-dark);
+}
+
+.btn-danger{
+  background:var(--danger);
+  color:#fff;
+  border-color:var(--danger);
+}
+
+.btn-ghost{
+  background:transparent;
+}
+
+/* grid de botones en el player */
+
+.grid-choices{
+  display:grid;
+  gap:10px;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+}
+
+@media (max-width:720px){
+  .grid-choices{grid-template-columns:1fr}
+}
+
+.note{
+  background:#f9fafb;
+  border-radius:var(--radius);
+  border:1px dashed var(--border);
+  padding:10px 12px;
+}
+
+/* ───────────────────────────────── EDITOR SHELL ───────────────────────────── */
+
+.editor-shell{
+  max-width:1440px;
+  margin:16px auto;
+  padding:0 24px 32px;
+}
+
+/* cabecera compacta */
+
+.editor-top{
+  margin-bottom:16px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:16px;
+}
+
+.editor-top-left{
+  flex:1;
+  min-width:0;
+}
+
+.editor-top-left h2{
+  margin:0;
+  font-size:1.1rem;
+}
+
+.editor-top-right{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-end;
+  gap:6px;
+}
+
+/* barra de acciones */
+
+.editor-actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  justify-content:flex-end;
+}
+
+/* ReactiveButton ancho moderado */
+.editor-actions .reactive-button{
+  min-width:130px;
+}
+
+/* layout 3 columnas: sidebar | escena | panel derecho */
+
+.editor-body{
+  display:grid;
+  grid-template-columns:260px minmax(0,1fr) 260px;
+  gap:16px;
+  align-items:flex-start;
+}
+
+.editor-aside{
+  align-self:flex-start;
+}
+
+.editor-main{
+  align-self:flex-start;
+}
+
+.editor-sidepanel{
+  align-self:flex-start;
+}
+
+/* responsive */
+
+@media (max-width:1200px){
+  .editor-body{
+    grid-template-columns:260px minmax(0,1fr);
+  }
+  .editor-sidepanel{
+    display:none;
+  }
+}
+
+@media (max-width:960px){
+  .editor-body{
+    grid-template-columns:1fr;
+  }
+}
+
+/* listas, chips, labels */
+
+.list{
+  margin:0;
+  padding:0;
+  list-style:none;
+}
+
+.list li{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  padding:4px 0;
+}
+
+.badge{
+  display:inline-flex;
+  align-items:center;
+  padding:3px 8px;
+  border-radius:999px;
+  background:#eef2ff;
+  color:#4f46e5;
+  font-size:.75rem;
+}
+
+.label{
+  font-size:.75rem;
+  font-weight:600;
+  color:var(--muted);
+  margin-bottom:4px;
+  display:block;
+}
+
+input,select,textarea{
+  width:100%;
+  padding:6px 8px;
+  border-radius:8px;
+  border:1px solid var(--border);
+  font-family:inherit;
+  font-size:.85rem;
+}
+
+textarea{
+  min-height:70px;
+  resize:vertical;
+}
+
+/* tarjeta principal de escena */
+
+.scene-card{
+  background:var(--panel);
+  border-radius:var(--radius);
+  border:1px solid var(--border);
+  box-shadow:var(--shadow);
+  padding:16px;
+}
+
+/* ───────────────────────── MEDIA + OVERLAYS (Editor) ─────────────────────── */
+
+.media-section{
+  margin-top:8px;
+}
+
+.media-frame{
+  margin-top:8px;
+  background:#f3f4f6;
+  border-radius:12px;
+  border:1px solid #e5e7eb;
+  padding:8px;
+  max-height:480px;
+  overflow:hidden;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.media-frame video,
+.media-frame img{
+  max-width:100%;
+  max-height:100%;
+  border-radius:8px;
+}
+
+/* toolbar overlays */
+
+.overlay-toolbar{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  align-items:center;
+  margin-bottom:4px;
+}
+
+.overlay-toolbar .btn{
+  border-radius:10px;
+}
+
+/* envoltura de overlays (SVG + HTML) */
+
+.overlay-wrap{
+  background:#f8fafc;
+  border:1px solid var(--border);
+  border-radius:12px;
+}
+
+/* ─────────────────────────── METADATA DE ESCENA ──────────────────────────── */
+
+.scene-meta-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:8px;
+}
+
+/* ───────────────────────────── OPCIONES DE ESCENA ────────────────────────── */
+
+.scene-options{
+  margin-top:16px;
+}
+
+.scene-options-grid{
+  display:grid;
+  gap:12px;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+}
+
+@media (min-width:1200px){
+  .scene-options-grid{
+    grid-template-columns:repeat(3,minmax(0,1fr));
+  }
+}
+
+@media (max-width:720px){
+  .scene-options-grid{
+    grid-template-columns:1fr;
+  }
+}
+
+.scene-option-card{
+  border-radius:10px;
+  border:1px solid var(--border);
+  padding:8px 10px;
+  background:#f9fafb;
+}
+/* ───────────────────────── Pro Video Player Shell ───────────────────────── */
+
+.media-card{
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(15,23,42,.08);
+  overflow: hidden;
+}
+
+.video-shell{
+  position: relative;
+  background: #0b1220; /* fondo oscuro elegante */
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.video-aspect{
+  aspect-ratio: 16/9;
+  width: 100%;
+}
+
+.video-shell video{
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+/* overlay de título/escena */
+.video-overlay-top{
+  position:absolute;
+  left: 14px;
+  top: 12px;
+  display:flex;
+  gap:10px;
+  align-items:center;
+  pointer-events:none;
+}
+
+.pill{
+  background: rgba(255,255,255,.12);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,.18);
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: .78rem;
+  font-weight: 600;
+}
+
+/* overlay de texto inferior tipo subtítulo */
+.video-overlay-bottom{
+  position:absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 12px;
+  background: rgba(0,0,0,.55);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 12px;
+  padding: 10px 12px;
+  color: #fff;
+  font-size: .92rem;
+  line-height: 1.35;
+}
+
+
+/* ================== PLAYER – FIX DEFINITIVO BOTONES ================== */
+
+.grid-choices > *{
+  height:64px;                 /* 🔥 MISMA ALTURA REAL */
+}
+
+.choice-btn{
+  height:64px;                 /* fuerza altura */
+  min-height:64px;
+  padding:0 18px;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  font-size:1.05rem;
+  font-weight:600;
+  line-height:1.2;
+  text-align:center;
+}
+

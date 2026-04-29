@@ -1,0 +1,1539 @@
+{
+  "id": "recepcion-clientes-iracundo",
+  "name": "Recepci\u00f3n de clientes: cliente iracundo",
+  "description": "Conversi\u00f3n del PowerPoint 01_01_Recepcion_Clientes_Iracundo a escenario branching interactivo.",
+  "initialSceneId": "diapositiva_01",
+  "scenes": {
+    "diapositiva_01": {
+      "id": "diapositiva_01",
+      "title": "Recepci\u00f3n de clientes: cliente iracundo",
+      "media": {
+        "type": "image",
+        "assetId": "/uploads/iracundo_image5.png"
+      },
+      "prompt": "RECEPCI\u00d3N DE CLIENTES CLIENTE IRACUNDO COMENZAR VOLVER AL MEN\u00da",
+      "choices": [],
+      "end": false,
+      "mode": "continue",
+      "continueLabel": "Comenzar",
+      "continueNextSceneId": "diapositiva_02",
+      "overlays": [
+        {
+          "id": "diapositiva_01_burbuja_1",
+          "kind": "bubble",
+          "bubbleShape": "rect",
+          "x": 0.02908792650918635,
+          "y": 0.37078011081948087,
+          "w": 0.9351968503937008,
+          "h": 0.17597987751531058,
+          "text": "RECEPCI\u00d3N DE CLIENTES",
+          "bubbleColor": "#ffffff",
+          "bubbleBg": "rgba(0,0,0,0.28)",
+          "bubbleTextColor": "#ffffff",
+          "tailSide": "bottom",
+          "tailOffset": 0.25,
+          "fontSize": 24,
+          "textAlign": "center",
+          "vAlign": "center",
+          "opacity": 1
+        },
+        {
+          "id": "diapositiva_01_burbuja_2",
+          "kind": "bubble",
+          "bubbleShape": "rect",
+          "x": 0.06829396325459317,
+          "y": 0.5239540196364343,
+          "w": 0.8634120734908136,
+          "h": 0.09881452318460192,
+          "text": "CLIENTE IRACUNDO",
+          "bubbleColor": "#ffffff",
+          "bubbleBg": "rgba(0,0,0,0.28)",
+          "bubbleTextColor": "#ffffff",
+          "tailSide": "bottom",
+          "tailOffset": 0.25,
+          "fontSize": 24,
+          "textAlign": "center",
+          "vAlign": "center",
+          "opacity": 1
+        },
+        {
+          "id": "diapositiva_01_texto_1",
+          "kind": "text",
+          "x": 0.4178477690288714,
+          "y": 0.7510790317876932,
+          "w": 0.16430446194225723,
+          "h": 0.06585010207057451,
+          "text": "VOLVER AL MEN\u00da",
+          "fill": "rgba(0,0,0,0)",
+          "stroke": "#ffffff",
+          "opacity": 1,
+          "fontSize": 20
+        }
+      ]
+    },
+    "diapositiva_02": {
+      "id": "diapositiva_02",
+      "title": "Escena 2",
+      "media": {
+        "type": "image",
+        "assetId": "/uploads/iracundo_image5.png"
+      },
+      "prompt": "Trabajas como recepcionista en una oficina. De pronto llega un usuario de af\u00e1n y trata de saltarse a la mujer que est\u00e1 de primera en la fila.",
+      "choices": [],
+      "end": false,
+      "mode": "continue",
+      "continueLabel": "Siguiente",
+      "continueNextSceneId": "diapositiva_03",
+      "overlays": [
+        {
+          "id": "diapositiva_02_burbuja_1",
+          "kind": "bubble",
+          "bubbleShape": "rect",
+          "x": 0.1584022309711286,
+          "y": 0.7477024399727812,
+          "w": 0.6831955380577428,
+          "h": 0.20893409157188686,
+          "text": "Trabajas como recepcionista en una oficina. De pronto llega un usuario de af\u00e1n y trata de saltarse a la mujer que est\u00e1 de primera en la fila.",
+          "bubbleColor": "#ffffff",
+          "bubbleBg": "rgba(0,0,0,0.28)",
+          "bubbleTextColor": "#ffffff",
+          "tailSide": "bottom",
+          "tailOffset": 0.25,
+          "fontSize": 22,
+          "textAlign": "center",
+          "vAlign": "center",
+          "opacity": 1
+        }
+      ]
+    },
+    "diapositiva_03": {
+      "id": "diapositiva_03",
+      "title": "Decisi\u00f3n 3",
+      "media": {
+        "type": "image",
+        "assetId": "/uploads/iracundo_image5.png"
+      },
+      "prompt": "\u00bfQU\u00c9 HACES? Lo saludas y lo atiendes. Lo ignoras y haces pasar a la mujer que est\u00e1 primero. Lo saludas y le pides amablemente, que espere su turno.",
+      "choices": [
+        {
+          "id": "diapositiva_03_opcion_1",
+          "label": "Lo saludas y lo atiendes.",
+          "nextSceneId": "diapositiva_24",
+          "scoreDelta": -2,
+          "feedback": null
+        },
+        {
+          "id": "diapositiva_03_opcion_2",
+          "label": "Lo ignoras y haces pasar a la mujer que est\u00e1 primero.",
+          "nextSceneId": "diapositiva_25",
+          "scoreDelta": -2,
+          "feedback": null
+        },
+        {
+          "id": "diapositiva_03_opcion_3",
+          "label": "Lo saludas y le pides amablemente que espere su turno.",
+          "nextSceneId": "diapositiva_04",
+          "scoreDelta": 5,
+          "feedback": null
+        }
+      ],
+      "end": false,
+      "mode": "choices",
+      "overlays": [
+        {
+          "id": "diapositiva_03_texto_1",
+          "kind": "text",
+          "x": 0.3013287401574803,
+          "y": 0.2554923690094294,
+          "w": 0.39734251968503936,
+          "h": 0.12347623213764947,
+          "text": "\u00bfQU\u00c9 HACES?",
+          "fill": "rgba(0,0,0,0)",
+          "stroke": "#ffffff",
+          "opacity": 1,
+          "fontSize": 18
+        },
+        {
+          "id": "diapositiva_03_texto_2",
+          "kind": "text",
+          "x": 0.14244860017497812,
+          "y": 0.6024739963060173,
+          "w": 0.22086614173228347,
+          "h": 0.3009623797025372,
+          "text": "Lo saludas y lo atiendes.",
+          "fill": "rgba(0,0,0,0)",
+          "stroke": "#ffffff",
+          "opacity": 1,
+          "fontSize": 18
+        }
+      ]
+    },
+    "diapositiva_04": {
+      "id": "diapositiva_04",
+      "title": "Escena 4",
+      "media": {
+        "type": "image",
+        "assetId": "/uploads/iracundo_image9.png"
+      },
+      "prompt": "Buenos d\u00edas, se\u00f1or. Perm\u00edtame primero atiendo a la se\u00f1ora que est\u00e1 en la fila y en un momento lo hago pasar.",
+      "choices": [],
+      "end": false,
+      "mode": "continue",
+      "continueLabel": "Siguiente",
+      "continueNextSceneId": "diapositiva_05",
+      "overlays": [
+        {
+          "id": "diapositiva_04_burbuja_1",
+          "kind": "bubble",
+          "bubbleShape": "rect",
+          "x": 0.4501071741032371,
+          "y": 0.04716778458248275,
+          "w": 0.3052755905511811,
+          "h": 0.5000976961213182,
+          "text": "Buenos d\u00edas, se\u00f1or. Perm\u00edtame primero atiendo a la se\u00f1ora que est\u00e1 en la fila y en un momento lo hago pasar.",
+          "bubbleColor": "#ffffff",
+          "bubbleBg": "rgba(0,0,0,0.28)",
+          "bubbleTextColor": "#ffffff",
+          "tailSide": "bottom",
+          "tailOffset": 0.82,
+          "fontSize": 22,
+          "textAlign": "center",
+          "vAlign": "center",
+          "opacity": 1
+        }
+      ]
+    },
+    "diapositiva_05": {
+      "id": "diapositiva_05",
+      "title": "Escena 5",
+      "media": {
+        "type": "image",
+        "assetId": "/uploads/iracundo_image7.png"
+      },
+      "prompt": "El usuario hace un mal gesto y se devuelve a esperar su turno en la fila.",
+      "choices": [],
+      "end": false,
+      "mode": "continue",
+      "continueLabel": "Siguiente",
+      "continueNextSceneId": "diapositiva_06",
+      "overlays": [
+        {
+          "id": "diapositiva_05_texto_1",
+          "kind": "text",
+          "x": 0.15272036307961503,
+          "y": 0.7616409059978614,
+          "w": 0.714501312335958,
+          "h": 0.13887430737824438,
+          "text": "El usuario hace un mal gesto y se devuelve a esperar su turno en la fila.",
+          "fill": "rgba(0,0,0,0)",
+          "stroke": "#ffffff",
+          "opacity": 1,
+          "fontSize": 20
+        }
+      ]
+    },
+    "diapositiva_06": {
+      "id": "diapositiva_06",
+      "title": "Escena 6",
+      "media": {
+        "type": "image",
+        "assetId": "/uploads/iracundo_image6.png"
+      },
+      "prompt": "Ahora s\u00ed, \u00bfen qu\u00e9 puedo ayudarle? Despu\u00e9s de atender a la se\u00f1ora, haces pasar al usuario.",
+      "choices": [],
+      "end": false,
+      "mode": "continue",
+      "continueLabel": "Siguiente",
+      "continueNextSceneId": "diapositiva_07",
+      "overlays": [
+        {
+          "id": "diapositiva_06_burbuja_1",
+          "kind": "bubble",
+          "bubbleShape": "rect",
+          "x": 0.5481988188976378,
+          "y": 0.18101147078837368,
+          "w": 0.24418635170603675,
+          "h": 0.23856372120151648,
+          "text": "Ahora s\u00ed, \u00bfen qu\u00e9 puedo ayudarle?",
+          "bubbleColor": "#ffffff",
+          "bubbleBg": "rgba(0,0,0,0.28)",
+          "bubbleTextColor": "#ffffff",
+          "tailSide": "bottom",
+          "tailOffset": 0.82,
+          "fontSize": 24,
+          "textAlign": "center",
+          "vAlign": "center",
+          "opacity": 1
+        },
+        {
+          "id": "diapositiva_06_texto_1",
+          "kind": "text",
+          "x": 0.07329396325459317,
+          "y": 0.7732137649460484,
+          "w": 0.8534120734908136,
+          "h": 0.08381452318460192,
+          "text": "Despu\u00e9s de atender a la se\u00f1ora, haces pasar al usuario.",
+          "fill": "rgba(0,0,0,0)",
+          "stroke": "#ffffff",
+          "opacity": 1,
+          "fontSize": 20
+        }
+      ]
+    },
+    "diapositiva_07": {
+      "id": "diapositiva_07",
+      "title": "Escena 7",
+      "media": {
+        "type": "image",
+        "assetId": "/uploads/iracundo_image14.png"
+      },
+      "prompt": "\u00bfSer\u00e1 que ya me puede atender? El usuario se acerca al mostrador con una actitud desafiante y prepotente.",
+      "choices": [],
+      "end": false,
+      "mode": "continue",
+      "continueLabel": "Siguiente",
+      "continueNextSceneId": "diapositiva_08",
+      "overlays": [
+        {
+          "id": "diapositiva_07_burbuja_1",
+          "kind": "bubble",
+          "bubbleShape": "rect",
+          "x": 0.39940726159230094,
+          "y": 0.13098230776708467,
+          "w": 0.2623293963254593,
+          "h": 0.17318022747156603,
+          "text": "\u00bfSer\u00e1 que ya me puede atender?",
+          "bubbleColor": "#ffffff",
+          "bubbleBg": "rgba(0,0,0,0.28)",
+          "bubbleTextColor": "#ffffff",
+          "tailSide": "bottom",
+          "tailOffset": 0.82,
+          "fontSize": 24,
+          "textAlign": "center",
+          "vAlign": "center",
+          "opacity": 1
+        },
+        {
+          "id": "diapositiva_07_texto_1",
+          "kind": "text",
+          "x": 0.07329396325459317,
+          "y": 0.7732137649460484,
+          "w": 0.8534120734908136,
+          "h": 0.13887430737824438,
+          "text": "El usuario se acerca al mostrador con una actitud desafiante y prepotente.",
+          "fill": "rgba(0,0,0,0)",
+          "stroke": "#ffffff",
+          "opacity": 1,
+          "fontSize": 20
+        }
+      ]
+    },
+    "diapositiva_08": {
+      "id": "diapositiva_08",
+      "title": "Decisi\u00f3n 8",
+      "media": {
+        "type": "image",
+        "assetId": "/uploads/iracundo_image14.png"
+      },
+      "prompt": "\u00bfQU\u00c9 HACES? Lo atiendes amablemente. Lo atiendes pero lo rega\u00f1as por su mala actitud. Le dices que no lo vas a atender por grosero.",
+      "choices": [
+        {
+          "id": "diapositiva_08_opcion_1",
+          "label": "Lo atiendes amablemente.",
+          "nextSceneId": "diapositiva_09",
+          "scoreDelta": 5,
+          "feedback": null
+        },
+        {
+          "id": "diapositiva_08_opcion_2",
+          "label": "Lo atiendes pero lo rega\u00f1as por su mala actitud.",
+          "nextSceneId": "diapositiva_26",
+          "scoreDelta": -2,
+          "feedback": null
+        },
+        {
+          "id": "diapositiva_08_opcion_3",
+          "label": "Le dices que no lo vas a atender por grosero.",
+          "nextSceneId": "diapositiva_27",
+          "scoreDelta": -2,
+          "feedback": null
+        }
+      ],
+      "end": false,
+      "mode": "choices",
+      "overlays": [
+        {
+          "id": "diapositiva_08_texto_1",
+          "kind": "text",
+          "x": 0.3013287401574803,
+          "y": 0.32403032954214056,
+          "w": 0.39734251968503936,
+          "h": 0.12347623213764947,
+          "text": "\u00bfQU\u00c9 HACES?",
+          "fill": "rgba(0,0,0,0)",
+          "stroke": "#ffffff",
+          "opacity": 1,
+          "fontSize": 18
+        },
+        {
+          "id": "diapositiva_08_texto_2",
+          "kind": "text",
+          "x": 0.13203193350831147,
+          "y": 0.6024739963060173,
+          "w": 0.23385826771653542,
+          "h": 0.3009623797025372,
+          "text": "Lo atiendes amablemente.",
+          "fill": "rgba(0,0,0,0)",
+          "stroke": "#ffffff",
+          "opacity": 1,
+          "fontSize": 18
+        }
+      ]
+    },
+    "diapositiva_09": {
+      "id": "diapositiva_09",
+      "title": "Escena 9",
+      "media": {
+        "type": "image",
+        "assetId": "/uploads/iracundo_image11.png"
+      },
+      "prompt": "Buenas tardes, mi nombre es Diana \u00bfc\u00f3mo le puedo ayudar?",
+      "choices": [],
+      "end": false,
+      "mode": "continue",
+      "continueLabel": "Siguiente",
+      "continueNextSceneId": "diapositiva_10",
+      "overlays": [
+        {
+          "id": "diapositiva_09_burbuja_1",
+          "kind": "bubble",
+          "bubbleShape": "rect",
+          "x": 0.501580927384077,
+          "y": 0.03804461942257218,
+          "w": 0.28408136482939633,
+          "h": 0.3039472149314669,
+          "text": "Buenas tardes, mi nombre es Diana \u00bfc\u00f3mo le puedo ayudar?",
+          "bubbleColor": "#ffffff",
+          "bubbleBg": "rgba(0,0,0,0.28)",
+          "bubbleTextColor": "#ffffff",
+          "tailSide": "bottom",
+          "tailOffset": 0.82,
+          "fontSize": 24,
+          "textAlign": "center",
+          "vAlign": "center",
+          "opacity": 1
+        }
+      ]
+    },
+    "diapositiva_10": {
+      "id": "diapositiva_10",
+      "title": "Escena 10",
+      "media": {
+        "type": "image",
+        "assetId": "/uploads/iracundo_image26.png"
+      },
+      "prompt": "Necesito al doctor Ibarra, urgente.",
+      "choices": [],
+      "end": false,
+      "mode": "continue",
+      "continueLabel": "Siguiente",
+      "continueNextSceneId": "diapositiva_11",
+      "overlays": [
+        {
+          "id": "diapositiva_10_burbuja_1",
+          "kind": "bubble",
+          "bubbleShape": "rect",
+          "x": 0.37560290901137355,
+          "y": 0.08634344318071352,
+          "w": 0.2217438757655293,
+          "h": 0.23853222513852435,
+          "text": "Necesito al doctor Ibarra, urgente.",
+          "bubbleColor": "#ffffff",
+          "bubbleBg": "rgba(0,0,0,0.28)",
+          "bubbleTextColor": "#ffffff",
+          "tailSide": "bottom",
+          "tailOffset": 0.82,
+          "fontSize": 24,
+          "textAlign": "center",
+          "vAlign": "center",
+          "opacity": 1
+        }
+      ]
+    },
+    "diapositiva_11": {
+      "id": "diapositiva_11",
+      "title": "Decisi\u00f3n 11",
+      "media": {
+        "type": "image",
+        "assetId": "/uploads/iracundo_image26.png"
+      },
+      "prompt": "No est\u00e1s segura si el doctor Ibarra est\u00e1 en la oficina. \u00bfQU\u00c9 HACES? Le dices que no est\u00e1 y llamas al siguiente usuario. Llamas a la oficina del doctor Ibarra para verificar si est\u00e1. Le haces pasar a la oficina del doctor Ibarra sin estar segura.",
+      "choices": [
+        {
+          "id": "diapositiva_11_opcion_1",
+          "label": "Le dices que no est\u00e1 y llamas al siguiente usuario.",
+          "nextSceneId": "diapositiva_29",
+          "scoreDelta": -2,
+          "feedback": null
+        },
+        {
+          "id": "diapositiva_11_opcion_2",
+          "label": "Llamas a la oficina del doctor Ibarra para verificar si est\u00e1.",
+          "nextSceneId": "diapositiva_12",
+          "scoreDelta": 5,
+          "feedback": null
+        },
+        {
+          "id": "diapositiva_11_opcion_3",
+          "label": "Le haces pasar a la oficina del doctor Ibarra sin estar segura.",
+          "nextSceneId": "diapositiva_30",
+          "scoreDelta": -2,
+          "feedback": null
+        }
+      ],
+      "end": false,
+      "mode": "choices",
+      "overlays": [
+        {
+          "id": "diapositiva_11_texto_1",
+          "kind": "text",
+          "x": 0.07329396325459317,
+          "y": 0.4412244580538544,
+          "w": 0.8534120734908136,
+          "h": 0.08381452318460192,
+          "text": "No est\u00e1s segura si el doctor Ibarra est\u00e1 en la oficina.",
+          "fill": "rgba(0,0,0,0)",
+          "stroke": "#ffffff",
+          "opacity": 1,
+          "fontSize": 18
+        },
+        {
+          "id": "diapositiva_11_texto_2",
+          "kind": "text",
+          "x": 0.29543416447944004,
+          "y": 0.5250413142801594,
+          "w": 0.39734251968503936,
+          "h": 0.12347623213764947,
+          "text": "\u00bfQU\u00c9 HACES?",
+          "fill": "rgba(0,0,0,0)",
+          "stroke": "#ffffff",
+          "opacity": 1,
+          "fontSize": 18
+        }
+      ]
+    },
+    "diapositiva_12": {
+      "id": "diapositiva_12",
+      "title": "Escena 12",
+      "media": {
+        "type": "image",
+        "assetId": "/uploads/iracundo_image17.png"
+      },
+      "prompt": "Perm\u00edtame verifico si el doctor est\u00e1. \u00bfMe recuerda su nombre?",
+      "choices": [],
+      "end": false,
+      "mode": "continue",
+      "continueLabel": "Siguiente",
+      "continueNextSceneId": "diapositiva_13",
+      "overlays": [
+        {
+          "id": "diapositiva_12_burbuja_1",
+          "kind": "bubble",
+          "bubbleShape": "rect",
+          "x": 0.4719466316710411,
+          "y": 0.617999902789929,
+          "w": 0.3686942257217848,
+          "h": 0.23856372120151648,
+          "text": "Perm\u00edtame verifico si el doctor est\u00e1. \u00bfMe recuerda su nombre?",
+          "bubbleColor": "#ffffff",
+          "bubbleBg": "rgba(0,0,0,0.28)",
+          "bubbleTextColor": "#ffffff",
+          "tailSide": "bottom",
+          "tailOffset": 0.82,
+          "fontSize": 24,
+          "textAlign": "center",
+          "vAlign": "center",
+          "opacity": 1
+        }
+      ]
+    },
+    "diapositiva_13": {
+      "id": "diapositiva_13",
+      "title": "Escena 13",
+      "media": {
+        "type": "image",
+        "assetId": "/uploads/iracundo_image11.png"
+      },
+      "prompt": "Dar\u00edo Maya, se\u00f1orita.",
+      "choices": [],
+      "end": false,
+      "mode": "continue",
+      "continueLabel": "Siguiente",
+      "continueNextSceneId": "diapositiva_14",
+      "overlays": [
+        {
+          "id": "diapositiva_13_burbuja_1",
+          "kind": "bubble",
+          "bubbleShape": "rect",
+          "x": 0.33445483377077867,
+          "y": 0.24776076601535918,
+          "w": 0.19861548556430447,
+          "h": 0.17318022747156603,
+          "text": "Dar\u00edo Maya, se\u00f1orita.",
+          "bubbleColor": "#ffffff",
+          "bubbleBg": "rgba(0,0,0,0.28)",
+          "bubbleTextColor": "#ffffff",
+          "tailSide": "bottom",
+          "tailOffset": 0.25,
+          "fontSize": 24,
+          "textAlign": "center",
+          "vAlign": "center",
+          "opacity": 1
+        }
+      ]
+    },
+    "diapositiva_14": {
+      "id": "diapositiva_14",
+      "title": "Decisi\u00f3n 14",
+      "media": {
+        "type": "image",
+        "assetId": "/uploads/iracundo_image24.png"
+      },
+      "prompt": "Llamas al doctor Ibarra a su oficina y no contesta. \u00bfQU\u00c9 HACES? Le dices que el doctor Ibarra no est\u00e1 y que no sabes a qu\u00e9 hora llega. Llamas al doctor Ibarra al celular. Le dices que lo espere pues es posible que no se demore.",
+      "choices": [
+        {
+          "id": "diapositiva_14_opcion_1",
+          "label": "Le dices que el doctor Ibarra no est\u00e1 y que no sabes a qu\u00e9 hora llega.",
+          "nextSceneId": "diapositiva_33",
+          "scoreDelta": -2,
+          "feedback": null
+        },
+        {
+          "id": "diapositiva_14_opcion_2",
+          "label": "Llamas al doctor Ibarra al celular.",
+          "nextSceneId": "diapositiva_15",
+          "scoreDelta": 5,
+          "feedback": null
+        },
+        {
+          "id": "diapositiva_14_opcion_3",
+          "label": "Le dices que lo espere pues es posible que no se demore.",
+          "nextSceneId": "diapositiva_35",
+          "scoreDelta": -2,
+          "feedback": null
+        }
+      ],
+      "end": false,
+      "mode": "choices",
+      "overlays": [
+        {
+          "id": "diapositiva_14_texto_1",
+          "kind": "text",
+          "x": 0.07329396325459317,
+          "y": 0.31509186351706037,
+          "w": 0.8534120734908136,
+          "h": 0.08381452318460192,
+          "text": "Llamas al doctor Ibarra a su oficina y no contesta.",
+          "fill": "rgba(0,0,0,0)",
+          "stroke": "#ffffff",
+          "opacity": 1,
+          "fontSize": 18
+        },
+        {
+          "id": "diapositiva_14_texto_2",
+          "kind": "text",
+          "x": 0.3013287401574803,
+          "y": 0.43826188393117527,
+          "w": 0.39734251968503936,
+          "h": 0.12347623213764947,
+          "text": "\u00bfQU\u00c9 HACES?",
+          "fill": "rgba(0,0,0,0)",
+          "stroke": "#ffffff",
+          "opacity": 1,
+          "fontSize": 18
+        }
+      ]
+    },
+    "diapositiva_15": {
+      "id": "diapositiva_15",
+      "title": "Escena 15",
+      "media": {
+        "type": "image",
+        "assetId": "/uploads/iracundo_image11.png"
+      },
+      "prompt": "El doctor no me contesta en su oficina. Perm\u00edtame lo llamo al celular.",
+      "choices": [],
+      "end": false,
+      "mode": "continue",
+      "continueLabel": "Siguiente",
+      "continueNextSceneId": "diapositiva_16",
+      "overlays": [
+        {
+          "id": "diapositiva_15_burbuja_1",
+          "kind": "bubble",
+          "bubbleShape": "rect",
+          "x": 0.4871068460192476,
+          "y": 0.0951652571206377,
+          "w": 0.3003543307086614,
+          "h": 0.3039472149314669,
+          "text": "El doctor no me contesta en su oficina. Perm\u00edtame lo llamo al celular.",
+          "bubbleColor": "#ffffff",
+          "bubbleBg": "rgba(0,0,0,0.28)",
+          "bubbleTextColor": "#ffffff",
+          "tailSide": "bottom",
+          "tailOffset": 0.82,
+          "fontSize": 24,
+          "textAlign": "center",
+          "vAlign": "center",
+          "opacity": 1
+        }
+      ]
+    },
+    "diapositiva_16": {
+      "id": "diapositiva_16",
+      "title": "Escena 16",
+      "media": {
+        "type": "image",
+        "assetId": "/uploads/iracundo_image19.png"
+      },
+      "prompt": "S\u00ed, pero no se demore que estoy muy retrasado.",
+      "choices": [],
+      "end": false,
+      "mode": "continue",
+      "continueLabel": "Siguiente",
+      "continueNextSceneId": "diapositiva_17",
+      "overlays": [
+        {
+          "id": "diapositiva_16_burbuja_1",
+          "kind": "bubble",
+          "bubbleShape": "rect",
+          "x": 0.3468591426071741,
+          "y": 0.12840138038300766,
+          "w": 0.290249343832021,
+          "h": 0.23856372120151648,
+          "text": "S\u00ed, pero no se demore que estoy muy retrasado.",
+          "bubbleColor": "#ffffff",
+          "bubbleBg": "rgba(0,0,0,0.28)",
+          "bubbleTextColor": "#ffffff",
+          "tailSide": "bottom",
+          "tailOffset": 0.82,
+          "fontSize": 24,
+          "textAlign": "center",
+          "vAlign": "center",
+          "opacity": 1
+        }
+      ]
+    },
+    "diapositiva_17": {
+      "id": "diapositiva_17",
+      "title": "Escena 17",
+      "media": {
+        "type": "image",
+        "assetId": "/uploads/iracundo_image22.jpg"
+      },
+      "prompt": "Al\u00f3 \u00bfDiana? \u00bfC\u00f3mo est\u00e1s?",
+      "choices": [],
+      "end": false,
+      "mode": "continue",
+      "continueLabel": "Siguiente",
+      "continueNextSceneId": "diapositiva_18",
+      "overlays": [
+        {
+          "id": "diapositiva_17_burbuja_1",
+          "kind": "bubble",
+          "bubbleShape": "rect",
+          "x": 0.300495406824147,
+          "y": 0.11935112277631962,
+          "w": 0.251994750656168,
+          "h": 0.17318022747156603,
+          "text": "Al\u00f3 \u00bfDiana? \u00bfC\u00f3mo est\u00e1s?",
+          "bubbleColor": "#ffffff",
+          "bubbleBg": "rgba(0,0,0,0.28)",
+          "bubbleTextColor": "#ffffff",
+          "tailSide": "bottom",
+          "tailOffset": 0.25,
+          "fontSize": 24,
+          "textAlign": "center",
+          "vAlign": "center",
+          "opacity": 1
+        }
+      ]
+    },
+    "diapositiva_18": {
+      "id": "diapositiva_18",
+      "title": "Escena 18",
+      "media": {
+        "type": "image",
+        "assetId": "/uploads/iracundo_image24.png"
+      },
+      "prompt": "Bien, doctor. Estoy con el se\u00f1or Dar\u00edo Maya, dice que lo necesita urgentemente.",
+      "choices": [],
+      "end": false,
+      "mode": "continue",
+      "continueLabel": "Siguiente",
+      "continueNextSceneId": "diapositiva_19",
+      "overlays": [
+        {
+          "id": "diapositiva_18_burbuja_1",
+          "kind": "bubble",
+          "bubbleShape": "rect",
+          "x": 0.3054076990376203,
+          "y": 0.5872263050452027,
+          "w": 0.297237532808399,
+          "h": 0.3693307086614173,
+          "text": "Bien, doctor. Estoy con el se\u00f1or Dar\u00edo Maya, dice que lo necesita urgentemente.",
+          "bubbleColor": "#ffffff",
+          "bubbleBg": "rgba(0,0,0,0.28)",
+          "bubbleTextColor": "#ffffff",
+          "tailSide": "bottom",
+          "tailOffset": 0.25,
+          "fontSize": 24,
+          "textAlign": "center",
+          "vAlign": "center",
+          "opacity": 1
+        }
+      ]
+    },
+    "diapositiva_19": {
+      "id": "diapositiva_19",
+      "title": "Escena 19",
+      "media": {
+        "type": "image",
+        "assetId": "/uploads/iracundo_image22.jpg"
+      },
+      "prompt": "\u00a1S \u00ed, Diana! D\u00edgale que en 5 minutos lo recibe el doctor Orozco.",
+      "choices": [],
+      "end": false,
+      "mode": "continue",
+      "continueLabel": "Siguiente",
+      "continueNextSceneId": "diapositiva_20",
+      "overlays": [
+        {
+          "id": "diapositiva_19_burbuja_1",
+          "kind": "bubble",
+          "bubbleShape": "rect",
+          "x": 0.20529910323709535,
+          "y": 0.1241678817925537,
+          "w": 0.29323490813648295,
+          "h": 0.3039472149314669,
+          "text": "\u00a1S \u00ed, Diana! D\u00edgale que en 5 minutos lo recibe el doctor Orozco.",
+          "bubbleColor": "#ffffff",
+          "bubbleBg": "rgba(0,0,0,0.28)",
+          "bubbleTextColor": "#ffffff",
+          "tailSide": "bottom",
+          "tailOffset": 0.25,
+          "fontSize": 24,
+          "textAlign": "center",
+          "vAlign": "center",
+          "opacity": 1
+        }
+      ]
+    },
+    "diapositiva_20": {
+      "id": "diapositiva_20",
+      "title": "Escena 20",
+      "media": {
+        "type": "image",
+        "assetId": "/uploads/iracundo_image21.png"
+      },
+      "prompt": "Por supuesto.",
+      "choices": [],
+      "end": false,
+      "mode": "continue",
+      "continueLabel": "Siguiente",
+      "continueNextSceneId": "diapositiva_21",
+      "overlays": [
+        {
+          "id": "diapositiva_20_burbuja_1",
+          "kind": "bubble",
+          "bubbleShape": "rect",
+          "x": 0.43105096237970253,
+          "y": 0.5216744434723437,
+          "w": 0.19884514435695538,
+          "h": 0.17318022747156603,
+          "text": "Por supuesto.",
+          "bubbleColor": "#ffffff",
+          "bubbleBg": "rgba(0,0,0,0.28)",
+          "bubbleTextColor": "#ffffff",
+          "tailSide": "bottom",
+          "tailOffset": 0.82,
+          "fontSize": 24,
+          "textAlign": "center",
+          "vAlign": "center",
+          "opacity": 1
+        }
+      ]
+    },
+    "diapositiva_21": {
+      "id": "diapositiva_21",
+      "title": "Escena 21",
+      "media": {
+        "type": "image",
+        "assetId": "/uploads/iracundo_image17.png"
+      },
+      "prompt": "Me dice que lo va a recibir el doctor Orozco en 5 minutos. \u00bfQuiere un caf\u00e9 mientras espera?",
+      "choices": [],
+      "end": false,
+      "mode": "continue",
+      "continueLabel": "Siguiente",
+      "continueNextSceneId": "diapositiva_22",
+      "overlays": [
+        {
+          "id": "diapositiva_21_burbuja_1",
+          "kind": "bubble",
+          "bubbleShape": "rect",
+          "x": 0.26095581802274714,
+          "y": 0.5720632837561971,
+          "w": 0.3281102362204725,
+          "h": 0.3693307086614173,
+          "text": "Me dice que lo va a recibir el doctor Orozco en 5 minutos. \u00bfQuiere un caf\u00e9 mientras espera?",
+          "bubbleColor": "#ffffff",
+          "bubbleBg": "rgba(0,0,0,0.28)",
+          "bubbleTextColor": "#ffffff",
+          "tailSide": "bottom",
+          "tailOffset": 0.25,
+          "fontSize": 24,
+          "textAlign": "center",
+          "vAlign": "center",
+          "opacity": 1
+        }
+      ]
+    },
+    "diapositiva_22": {
+      "id": "diapositiva_22",
+      "title": "Escena 22",
+      "media": {
+        "type": "image",
+        "assetId": "/uploads/iracundo_image11.png"
+      },
+      "prompt": "S\u00ed, le agradezco mucho. Y le recibo el caf\u00e9, muy amable.",
+      "choices": [],
+      "end": false,
+      "mode": "continue",
+      "continueLabel": "Siguiente",
+      "continueNextSceneId": "diapositiva_23",
+      "overlays": [
+        {
+          "id": "diapositiva_22_burbuja_1",
+          "kind": "bubble",
+          "bubbleShape": "rect",
+          "x": 0.348669072615923,
+          "y": 0.13098230776708467,
+          "w": 0.25038713910761157,
+          "h": 0.3039472149314669,
+          "text": "S\u00ed, le agradezco mucho. Y le recibo el caf\u00e9, muy amable.",
+          "bubbleColor": "#ffffff",
+          "bubbleBg": "rgba(0,0,0,0.28)",
+          "bubbleTextColor": "#ffffff",
+          "tailSide": "bottom",
+          "tailOffset": 0.82,
+          "fontSize": 24,
+          "textAlign": "center",
+          "vAlign": "center",
+          "opacity": 1
+        }
+      ]
+    },
+    "diapositiva_23": {
+      "id": "diapositiva_23",
+      "title": "Cierre exitoso",
+      "media": {
+        "type": "image",
+        "assetId": "/uploads/iracundo_image18.png"
+      },
+      "prompt": "\u00a1MUY BIEN! Has terminado de ofrecer un servicio de calidad. Cumpliste con tu misi\u00f3n. TERMINAR",
+      "choices": [],
+      "end": true,
+      "mode": "continue",
+      "continueLabel": "Terminar",
+      "continueNextSceneId": null,
+      "overlays": [
+        {
+          "id": "diapositiva_23_burbuja_1",
+          "kind": "bubble",
+          "bubbleShape": "rect",
+          "x": 0.2963287401574803,
+          "y": 0.43326188393117526,
+          "w": 0.4073425196850394,
+          "h": 0.13847623213764948,
+          "text": "\u00a1MUY BIEN!",
+          "bubbleColor": "#ffffff",
+          "bubbleBg": "rgba(0,0,0,0.28)",
+          "bubbleTextColor": "#ffffff",
+          "tailSide": "bottom",
+          "tailOffset": 0.25,
+          "fontSize": 24,
+          "textAlign": "center",
+          "vAlign": "center",
+          "opacity": 1
+        },
+        {
+          "id": "diapositiva_23_burbuja_2",
+          "kind": "bubble",
+          "bubbleShape": "rect",
+          "x": 0.1887937445319335,
+          "y": 0.5681019733644406,
+          "w": 0.643989501312336,
+          "h": 0.15387430737824437,
+          "text": "Has terminado de ofrecer un servicio de calidad. Cumpliste con tu misi\u00f3n.",
+          "bubbleColor": "#ffffff",
+          "bubbleBg": "rgba(0,0,0,0.28)",
+          "bubbleTextColor": "#ffffff",
+          "tailSide": "bottom",
+          "tailOffset": 0.25,
+          "fontSize": 24,
+          "textAlign": "center",
+          "vAlign": "center",
+          "opacity": 1
+        }
+      ]
+    },
+    "diapositiva_24": {
+      "id": "diapositiva_24",
+      "title": "Retroalimentaci\u00f3n",
+      "media": {
+        "type": "image",
+        "assetId": "/uploads/iracundo_image31.png"
+      },
+      "prompt": "\u00a1\u00bfPero c\u00f3mo se le ocurre atender primero a este se\u00f1or?! \u00a1\u00bfNo ve que yo estaba antes que \u00e9l?! Siempre debes atender a los usuarios respetando el orden de llegada. VOLVER A INTENTAR",
+      "choices": [],
+      "end": false,
+      "mode": "continue",
+      "continueLabel": "Volver a intentar",
+      "continueNextSceneId": "diapositiva_03",
+      "overlays": [
+        {
+          "id": "diapositiva_24_burbuja_1",
+          "kind": "bubble",
+          "bubbleShape": "rect",
+          "x": 0.24409503499562554,
+          "y": 0.029373481092641197,
+          "w": 0.3557677165354331,
+          "h": 0.3693307086614173,
+          "text": "\u00a1\u00bfPero c\u00f3mo se le ocurre atender primero a este se\u00f1or?! \u00a1\u00bfNo ve que yo estaba antes que \u00e9l?!",
+          "bubbleColor": "#ffffff",
+          "bubbleBg": "rgba(0,0,0,0.28)",
+          "bubbleTextColor": "#ffffff",
+          "tailSide": "bottom",
+          "tailOffset": 0.25,
+          "fontSize": 24,
+          "textAlign": "center",
+          "vAlign": "center",
+          "opacity": 1
+        },
+        {
+          "id": "diapositiva_24_texto_1",
+          "kind": "text",
+          "x": 0.07329396325459317,
+          "y": 0.710411198600175,
+          "w": 0.8534120734908136,
+          "h": 0.08381452318460192,
+          "text": "Siempre debes atender a los usuarios respetando el orden de llegada.",
+          "fill": "rgba(0,0,0,0)",
+          "stroke": "#ffffff",
+          "opacity": 1,
+          "fontSize": 20
+        }
+      ]
+    },
+    "diapositiva_25": {
+      "id": "diapositiva_25",
+      "title": "Retroalimentaci\u00f3n",
+      "media": {
+        "type": "image",
+        "assetId": "/uploads/iracundo_image35.png"
+      },
+      "prompt": "Siempre debes mostrar inter\u00e9s y respeto por los usuarios. \u00a1Pero se\u00f1orita, no me ignore! Si no me va a atender, mejor d\u00edgame. VOLVER A INTENTAR",
+      "choices": [],
+      "end": false,
+      "mode": "continue",
+      "continueLabel": "Volver a intentar",
+      "continueNextSceneId": "diapositiva_03",
+      "overlays": [
+        {
+          "id": "diapositiva_25_texto_1",
+          "kind": "text",
+          "x": 0.07329396325459317,
+          "y": 0.7289297171186935,
+          "w": 0.8534120734908136,
+          "h": 0.08381452318460192,
+          "text": "Siempre debes mostrar inter\u00e9s y respeto por los usuarios.",
+          "fill": "rgba(0,0,0,0)",
+          "stroke": "#ffffff",
+          "opacity": 1,
+          "fontSize": 20
+        },
+        {
+          "id": "diapositiva_25_burbuja_1",
+          "kind": "bubble",
+          "bubbleShape": "rect",
+          "x": 0.20193897637795274,
+          "y": 0.08082191114999514,
+          "w": 0.31498687664041997,
+          "h": 0.3039472149314669,
+          "text": "\u00a1Pero se\u00f1orita, no me ignore! Si no me va a atender, mejor d\u00edgame.",
+          "bubbleColor": "#ffffff",
+          "bubbleBg": "rgba(0,0,0,0.28)",
+          "bubbleTextColor": "#ffffff",
+          "tailSide": "bottom",
+          "tailOffset": 0.25,
+          "fontSize": 24,
+          "textAlign": "center",
+          "vAlign": "center",
+          "opacity": 1
+        }
+      ]
+    },
+    "diapositiva_26": {
+      "id": "diapositiva_26",
+      "title": "Retroalimentaci\u00f3n",
+      "media": {
+        "type": "image",
+        "assetId": "/uploads/iracundo_image32.png"
+      },
+      "prompt": "Debes demostrar respeto antes que juzgar a los usuarios. \u00a1A m\u00ed no me rega\u00f1e! \u00a1H\u00e1game el favor! El doctor Ibarra va a saber de usted y de c\u00f3mo trata a los usuarios. VOLVER A INTENTAR",
+      "choices": [],
+      "end": false,
+      "mode": "continue",
+      "continueLabel": "Volver a intentar",
+      "continueNextSceneId": "diapositiva_08",
+      "overlays": [
+        {
+          "id": "diapositiva_26_burbuja_1",
+          "kind": "bubble",
+          "bubbleShape": "rect",
+          "x": 0.06829396325459317,
+          "y": 0.6961519393409157,
+          "w": 0.8634120734908136,
+          "h": 0.09881452318460192,
+          "text": "Debes demostrar respeto antes que juzgar a los usuarios.",
+          "bubbleColor": "#ffffff",
+          "bubbleBg": "rgba(0,0,0,0.28)",
+          "bubbleTextColor": "#ffffff",
+          "tailSide": "bottom",
+          "tailOffset": 0.25,
+          "fontSize": 24,
+          "textAlign": "center",
+          "vAlign": "center",
+          "opacity": 1
+        },
+        {
+          "id": "diapositiva_26_burbuja_2",
+          "kind": "bubble",
+          "bubbleShape": "rect",
+          "x": 0.2930533683289589,
+          "y": 0.012721395936619032,
+          "w": 0.3765354330708662,
+          "h": 0.3693307086614173,
+          "text": "\u00a1A m\u00ed no me rega\u00f1e! \u00a1H\u00e1game el favor! El doctor Ibarra va a saber de usted y de c\u00f3mo trata a los usuarios.",
+          "bubbleColor": "#ffffff",
+          "bubbleBg": "rgba(0,0,0,0.28)",
+          "bubbleTextColor": "#ffffff",
+          "tailSide": "bottom",
+          "tailOffset": 0.25,
+          "fontSize": 22,
+          "textAlign": "center",
+          "vAlign": "center",
+          "opacity": 1
+        }
+      ]
+    },
+    "diapositiva_27": {
+      "id": "diapositiva_27",
+      "title": "Escena 27",
+      "media": {
+        "type": "image",
+        "assetId": "/uploads/iracundo_image28.png"
+      },
+      "prompt": "Mire, se\u00f1or, yo a usted no lo atiendo por grosero. Se me retira de la oficina.",
+      "choices": [],
+      "end": false,
+      "mode": "continue",
+      "continueLabel": "Siguiente",
+      "continueNextSceneId": "diapositiva_28",
+      "overlays": [
+        {
+          "id": "diapositiva_27_burbuja_1",
+          "kind": "bubble",
+          "bubbleShape": "rect",
+          "x": 0.42331091426071743,
+          "y": 0.165243997278118,
+          "w": 0.30668635170603675,
+          "h": 0.3039472149314669,
+          "text": "Mire, se\u00f1or, yo a usted no lo atiendo por grosero. Se me retira de la oficina.",
+          "bubbleColor": "#ffffff",
+          "bubbleBg": "rgba(0,0,0,0.28)",
+          "bubbleTextColor": "#ffffff",
+          "tailSide": "bottom",
+          "tailOffset": 0.82,
+          "fontSize": 24,
+          "textAlign": "center",
+          "vAlign": "center",
+          "opacity": 1
+        }
+      ]
+    },
+    "diapositiva_28": {
+      "id": "diapositiva_28",
+      "title": "Retroalimentaci\u00f3n",
+      "media": {
+        "type": "image",
+        "assetId": "/uploads/iracundo_image32.png"
+      },
+      "prompt": "El usuario decide llamar a tu jefe. Nunca debes discutir con los usuarios ni negar el servicio. \u00a1\u00bfC\u00f3mo?! Ya mismo llamo al doctor Ibarra para que sepa de su mala atenci\u00f3n. VOLVER A INTENTAR",
+      "choices": [],
+      "end": false,
+      "mode": "continue",
+      "continueLabel": "Volver a intentar",
+      "continueNextSceneId": "diapositiva_08",
+      "overlays": [
+        {
+          "id": "diapositiva_28_burbuja_1",
+          "kind": "bubble",
+          "bubbleShape": "rect",
+          "x": 0.06829396325459317,
+          "y": 0.6699829882375814,
+          "w": 0.8634120734908136,
+          "h": 0.15387430737824437,
+          "text": "El usuario decide llamar a tu jefe. Nunca debes discutir con los usuarios ni negar el servicio.",
+          "bubbleColor": "#ffffff",
+          "bubbleBg": "rgba(0,0,0,0.28)",
+          "bubbleTextColor": "#ffffff",
+          "tailSide": "bottom",
+          "tailOffset": 0.25,
+          "fontSize": 22,
+          "textAlign": "center",
+          "vAlign": "center",
+          "opacity": 1
+        },
+        {
+          "id": "diapositiva_28_burbuja_2",
+          "kind": "bubble",
+          "bubbleShape": "rect",
+          "x": 0.2873720472440945,
+          "y": 0.04716778458248275,
+          "w": 0.3236154855643045,
+          "h": 0.3039472149314669,
+          "text": "\u00a1\u00bfC\u00f3mo?! Ya mismo llamo al doctor Ibarra para que sepa de su mala atenci\u00f3n.",
+          "bubbleColor": "#ffffff",
+          "bubbleBg": "rgba(0,0,0,0.28)",
+          "bubbleTextColor": "#ffffff",
+          "tailSide": "bottom",
+          "tailOffset": 0.25,
+          "fontSize": 24,
+          "textAlign": "center",
+          "vAlign": "center",
+          "opacity": 1
+        }
+      ]
+    },
+    "diapositiva_29": {
+      "id": "diapositiva_29",
+      "title": "Retroalimentaci\u00f3n",
+      "media": {
+        "type": "image",
+        "assetId": "/uploads/iracundo_image30.png"
+      },
+      "prompt": "Siempre de completar el servicio de un usuario antes de seguir con otro. Doctor, \u00bfc\u00f3mo est\u00e1? Pues yo muy mal. La recepcionista que tiene ac\u00e1 me ignor\u00f3 y... VOLVER A INTENTAR",
+      "choices": [],
+      "end": false,
+      "mode": "continue",
+      "continueLabel": "Volver a intentar",
+      "continueNextSceneId": "diapositiva_11",
+      "overlays": [
+        {
+          "id": "diapositiva_29_texto_1",
+          "kind": "text",
+          "x": 0.07329396325459317,
+          "y": 0.7567074948964713,
+          "w": 0.8534120734908136,
+          "h": 0.08381452318460192,
+          "text": "Siempre de completar el servicio de un usuario antes de seguir con otro.",
+          "fill": "rgba(0,0,0,0)",
+          "stroke": "#ffffff",
+          "opacity": 1,
+          "fontSize": 20
+        },
+        {
+          "id": "diapositiva_29_burbuja_1",
+          "kind": "bubble",
+          "bubbleShape": "rect",
+          "x": 0.47033628608923883,
+          "y": 0.09974871196655972,
+          "w": 0.3623950131233596,
+          "h": 0.3039472149314669,
+          "text": "Doctor, \u00bfc\u00f3mo est\u00e1? Pues yo muy mal. La recepcionista que tiene ac\u00e1 me ignor\u00f3 y...",
+          "bubbleColor": "#ffffff",
+          "bubbleBg": "rgba(0,0,0,0.28)",
+          "bubbleTextColor": "#ffffff",
+          "tailSide": "bottom",
+          "tailOffset": 0.82,
+          "fontSize": 24,
+          "textAlign": "center",
+          "vAlign": "center",
+          "opacity": 1
+        }
+      ]
+    },
+    "diapositiva_30": {
+      "id": "diapositiva_30",
+      "title": "Escena 30",
+      "media": {
+        "type": "image",
+        "assetId": "/uploads/iracundo_image17.png"
+      },
+      "prompt": "Mmmm, s\u00ed, bien pueda pase a la oficina del doctor.",
+      "choices": [],
+      "end": false,
+      "mode": "continue",
+      "continueLabel": "Siguiente",
+      "continueNextSceneId": "diapositiva_31",
+      "overlays": [
+        {
+          "id": "diapositiva_30_burbuja_1",
+          "kind": "bubble",
+          "bubbleShape": "rect",
+          "x": 0.43910542432195976,
+          "y": 0.5959186351706036,
+          "w": 0.29753280839895013,
+          "h": 0.23856372120151648,
+          "text": "Mmmm, s\u00ed, bien pueda pase a la oficina del doctor.",
+          "bubbleColor": "#ffffff",
+          "bubbleBg": "rgba(0,0,0,0.28)",
+          "bubbleTextColor": "#ffffff",
+          "tailSide": "bottom",
+          "tailOffset": 0.82,
+          "fontSize": 24,
+          "textAlign": "center",
+          "vAlign": "center",
+          "opacity": 1
+        }
+      ]
+    },
+    "diapositiva_31": {
+      "id": "diapositiva_31",
+      "title": "Escena 31",
+      "media": {
+        "type": "image",
+        "assetId": "/uploads/iracundo_image37.png"
+      },
+      "prompt": "El usuario entra al edificio y se da cuenta que el doctor Ibarra no est\u00e1.",
+      "choices": [],
+      "end": false,
+      "mode": "continue",
+      "continueLabel": "Siguiente",
+      "continueNextSceneId": "diapositiva_32",
+      "overlays": [
+        {
+          "id": "diapositiva_31_texto_1",
+          "kind": "text",
+          "x": 0.07329396325459317,
+          "y": 0.7567074948964713,
+          "w": 0.8534120734908136,
+          "h": 0.08381452318460192,
+          "text": "El usuario entra al edificio y se da cuenta que el doctor Ibarra no est\u00e1.",
+          "fill": "rgba(0,0,0,0)",
+          "stroke": "#ffffff",
+          "opacity": 1,
+          "fontSize": 20
+        }
+      ]
+    },
+    "diapositiva_32": {
+      "id": "diapositiva_32",
+      "title": "Retroalimentaci\u00f3n",
+      "media": {
+        "type": "image",
+        "assetId": "/uploads/iracundo_image35.png"
+      },
+      "prompt": "Siempre debes completar el servicio de un usuario antes de seguir con otro. Ni\u00f1a, el doctor Ibarra no est\u00e1 en la oficina. \u00bfPor qu\u00e9 me hace perder el tiempo? VOLVER A INTENTAR",
+      "choices": [],
+      "end": false,
+      "mode": "continue",
+      "continueLabel": "Volver a intentar",
+      "continueNextSceneId": "diapositiva_11",
+      "overlays": [
+        {
+          "id": "diapositiva_32_texto_1",
+          "kind": "text",
+          "x": 0.05328083989501312,
+          "y": 0.7567074948964713,
+          "w": 0.8934383202099737,
+          "h": 0.08381452318460192,
+          "text": "Siempre debes completar el servicio de un usuario antes de seguir con otro.",
+          "fill": "rgba(0,0,0,0)",
+          "stroke": "#ffffff",
+          "opacity": 1,
+          "fontSize": 20
+        },
+        {
+          "id": "diapositiva_32_burbuja_1",
+          "kind": "bubble",
+          "bubbleShape": "rect",
+          "x": 0.21524825021872265,
+          "y": 0.05331029454651502,
+          "w": 0.370498687664042,
+          "h": 0.3039472149314669,
+          "text": "Ni\u00f1a, el doctor Ibarra no est\u00e1 en la oficina. \u00bfPor qu\u00e9 me hace perder el tiempo?",
+          "bubbleColor": "#ffffff",
+          "bubbleBg": "rgba(0,0,0,0.28)",
+          "bubbleTextColor": "#ffffff",
+          "tailSide": "bottom",
+          "tailOffset": 0.25,
+          "fontSize": 24,
+          "textAlign": "center",
+          "vAlign": "center",
+          "opacity": 1
+        }
+      ]
+    },
+    "diapositiva_33": {
+      "id": "diapositiva_33",
+      "title": "Escena 33",
+      "media": {
+        "type": "image",
+        "assetId": "/uploads/iracundo_image39.png"
+      },
+      "prompt": "El doctor Ibarra no est\u00e1 y la verdad no s\u00e9 a qu\u00e9 horas llega.",
+      "choices": [],
+      "end": false,
+      "mode": "continue",
+      "continueLabel": "Siguiente",
+      "continueNextSceneId": "diapositiva_34",
+      "overlays": [
+        {
+          "id": "diapositiva_33_burbuja_1",
+          "kind": "bubble",
+          "bubbleShape": "rect",
+          "x": 0.380498687664042,
+          "y": 0.54749343832021,
+          "w": 0.2706627296587927,
+          "h": 0.3039472149314669,
+          "text": "El doctor Ibarra no est\u00e1 y la verdad no s\u00e9 a qu\u00e9 horas llega.",
+          "bubbleColor": "#ffffff",
+          "bubbleBg": "rgba(0,0,0,0.28)",
+          "bubbleTextColor": "#ffffff",
+          "tailSide": "bottom",
+          "tailOffset": 0.82,
+          "fontSize": 24,
+          "textAlign": "center",
+          "vAlign": "center",
+          "opacity": 1
+        }
+      ]
+    },
+    "diapositiva_34": {
+      "id": "diapositiva_34",
+      "title": "Retroalimentaci\u00f3n",
+      "media": {
+        "type": "image",
+        "assetId": "/uploads/iracundo_image32.png"
+      },
+      "prompt": "El usuario llama a tu jefe. Siempre debes resolver totalmente todas la solicitudes de los usuarios. \u00bfY no piensa hacer nada m\u00e1s? Qu\u00e9 mal servicio el suyo. Voy a poner la queja. VOLVER A INTENTAR",
+      "choices": [],
+      "end": false,
+      "mode": "continue",
+      "continueLabel": "Volver a intentar",
+      "continueNextSceneId": "diapositiva_14",
+      "overlays": [
+        {
+          "id": "diapositiva_34_texto_1",
+          "kind": "text",
+          "x": 0.07329396325459317,
+          "y": 0.725376689024983,
+          "w": 0.8534120734908136,
+          "h": 0.13887430737824438,
+          "text": "El usuario llama a tu jefe. Siempre debes resolver totalmente todas la solicitudes de los usuarios.",
+          "fill": "rgba(0,0,0,0)",
+          "stroke": "#ffffff",
+          "opacity": 1,
+          "fontSize": 20
+        },
+        {
+          "id": "diapositiva_34_burbuja_1",
+          "kind": "bubble",
+          "bubbleShape": "rect",
+          "x": 0.30422462817147855,
+          "y": 0.10256294352094876,
+          "w": 0.33923228346456696,
+          "h": 0.3039472149314669,
+          "text": "\u00bfY no piensa hacer nada m\u00e1s? Qu\u00e9 mal servicio el suyo. Voy a poner la queja.",
+          "bubbleColor": "#ffffff",
+          "bubbleBg": "rgba(0,0,0,0.28)",
+          "bubbleTextColor": "#ffffff",
+          "tailSide": "bottom",
+          "tailOffset": 0.25,
+          "fontSize": 24,
+          "textAlign": "center",
+          "vAlign": "center",
+          "opacity": 1
+        }
+      ]
+    },
+    "diapositiva_35": {
+      "id": "diapositiva_35",
+      "title": "Escena 35",
+      "media": {
+        "type": "image",
+        "assetId": "/uploads/iracundo_image17.png"
+      },
+      "prompt": "S\u00ed, se\u00f1or, espere que el doctor Ibarra no se demora.",
+      "choices": [],
+      "end": false,
+      "mode": "continue",
+      "continueLabel": "Siguiente",
+      "continueNextSceneId": "diapositiva_36",
+      "overlays": [
+        {
+          "id": "diapositiva_35_burbuja_1",
+          "kind": "bubble",
+          "bubbleShape": "rect",
+          "x": 0.4563298337707786,
+          "y": 0.6117006901915039,
+          "w": 0.3094422572178478,
+          "h": 0.23856372120151648,
+          "text": "S\u00ed, se\u00f1or, espere que el doctor Ibarra no se demora.",
+          "bubbleColor": "#ffffff",
+          "bubbleBg": "rgba(0,0,0,0.28)",
+          "bubbleTextColor": "#ffffff",
+          "tailSide": "bottom",
+          "tailOffset": 0.82,
+          "fontSize": 24,
+          "textAlign": "center",
+          "vAlign": "center",
+          "opacity": 1
+        }
+      ]
+    },
+    "diapositiva_36": {
+      "id": "diapositiva_36",
+      "title": "Escena 36",
+      "media": {
+        "type": "image",
+        "assetId": "/uploads/iracundo_image38.png"
+      },
+      "prompt": "Ha pasado media hora y el doctor Ibarra no ha llegado.",
+      "choices": [],
+      "end": false,
+      "mode": "continue",
+      "continueLabel": "Siguiente",
+      "continueNextSceneId": "diapositiva_34",
+      "overlays": [
+        {
+          "id": "diapositiva_36_texto_1",
+          "kind": "text",
+          "x": 0.07329396325459317,
+          "y": 0.7567074948964713,
+          "w": 0.8534120734908136,
+          "h": 0.08381452318460192,
+          "text": "Ha pasado media hora y el doctor Ibarra no ha llegado.",
+          "fill": "rgba(0,0,0,0)",
+          "stroke": "#ffffff",
+          "opacity": 1,
+          "fontSize": 20
+        }
+      ]
+    }
+  },
+  "version": "0.1"
+}

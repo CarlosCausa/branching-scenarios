@@ -1,0 +1,134 @@
+# ===== ENTIDADES PROPIAS / MARCA =====
+causa y efecto sas => Causa y Efecto S.A.S.
+causa y efecto s a s => Causa y Efecto S.A.S.
+causa & efecto  => Causa y Efecto S.A.S.
+jose efecto saz => Causa y Efecto S.A.S.   # confusión frecuente
+neuro skills|neuro-skill|neuroesquil|neuroskil => Neuroskills
+skill track|esquiltrak|esquil track => SkillTrack
+
+# ===== PRUEBAS / TÉRMINOS PSICOMÉTRICOS =====
+figura humana bajo la lluvia|figura humana bajo lluvia|figura bajo la lluvia => Figura Humana Bajo la Lluvia
+pardú|pardiu|perdú => Purdue
+mines ota|minesota|minesotta => Minnesota
+
+# ===== UNIVERSIDADES / INSTITUTOS =====
+u p b|upebe|yu pe be => UPB
+universidad de antioquia|u de a|ude a|u dea => UdeA
+e a f i t|eafif|eafid|i a fit => EAFIT
+ceipa|cey pa|ceipa universidad => CEIPA
+politecnico sur americano|politécnico sur americano|politecnico suramercano => Politécnico Suramericano
+compuedu|compu edu|com pu edu => Compuedu
+itelme|i telme|i tel me => ITELME
+politecnico jaime isaza cadavid|poli jaime isaza cadavid|politécnico jaime isaza => Politécnico Jaime Isaza Cadavid
+politecnico j i c|politecnico jic|poli jic => Politécnico JIC
+
+# ===== APPS / MARCAS COMUNES =====
+indriver|in driver|en driver => Indriver
+uber|huber => Uber
+yutub|you tub|yu tub => YouTube
+guasap|guatsap|what sap|wuasap => WhatsApp
+istagram|insta gram => Instagram
+
+# ===== SALUDOS / LÉXICO MEDELLÍN (para fijar ortografía) =====
+hola mor|ola mor|hola more => ¡Hola, mor!
+quiubo pues|kiubo pues|quiubos pues => Quiubo pues
+que mas pues|qué mas pues|que más pues => ¿Qué más pues?
+todo bien o que|todo bien o qué => Todo bien o qué
+parce hagale|parce hágale|parce agale => Parce, hágale
+mijo tranquilo|mijo, tranquilo|mi hijo tranquilo => Mijo, tranquilo
+eso esta muy bacano|eso está muy vacano => Eso está muy bacano
+de una pues|de una, pues => De una, pues
+que cuenta pues|qué cuenta pues|que cuentas pues => ¿Qué cuenta pues?
+ave maria pues|ave maría pues => ¡Ave María pues!
+nos pillamos ahorita|nos pillamos ahorita pues => Nos pillamos ahorita
+todo fino parce|todo fino, parce => Todo fino, parce
+no sea sapo|no seas sapo => No sea sapo
+esta muy berraco eso|está muy berraco eso => Está muy berraco eso
+hagale pues mijo|hágale pues mijo => Hágale pues, mijo
+como asi parce|¿como así parce?|como así, parce => ¿Cómo así, parce?
+no jodas|no jodás => No jodás
+tan charro usted|tan charro, usted => Tan charro usted
+ese man es muy teso|ese man es muy teso pues => Ese man es muy teso
+
+# ===== TOPÓNIMOS (acentos y variantes comunes) =====
+san andres de cuerquia|san andrés de cuerkia|san andres de cuerquía => San Andrés de Cuerquia
+belencito|belencito (san javier) => Belencito
+bengachi|vengachi|vegachí => Vegachí
+moscu 1|moscú 1|moscu uno => Moscú Nº 1
+moscu 2|moscú 2|moscu dos => Moscú Nº 2
+santo domingo savio 1|santo domingo savio nº 1|santo domingo savio uno => Santo Domingo Savio Nº 1
+santo domingo savio 2|santo domingo savio nº 2|santo domingo savio dos => Santo Domingo Savio Nº 2
+doce de octubre 1|12 de octubre 1|doce octubre uno|el doce => Doce de Octubre Nº 1
+doce de octubre 2|12 de octubre 2|doce octubre dos => Doce de Octubre Nº 2
+villa nisa|villa niza => Villa Niza
+juan 23|juan xxiii|juan xiii (la quiebra) => Juan XXIII (La Quiebra)
+juan 23 (san javier)|juan xxiii san javier => Juan XXIII (San Javier)
+la america|la américa => La América
+simon bolivar|simón bolívar => Simón Bolívar
+barrio colon|barrio colón => Barrio Colón
+prado centro|prado-centro => Prado Centro
+manrique central |manrique central número uno => Manrique Central Nº 1
+campo valdes 1|campo valdés nº 1 => Campo Valdés Nº 1
+campo valdes 2|campo valdés nº 2 => Campo Valdés Nº 2
+la piñuela|la pinuela => La Piñuela
+berlin|berlín => Berlín
+granizal|granisal => Granizal
+yarumal|yarumal (antioquia) => Yarumal
+zaragoza|saragoza => Zaragoza
+itagüí|Itagui|itagu
+ituango|itüango|ituanco => Ituango
+urrao|urrao => Urrao
+rionegro|rio negro => Rionegro
+el peñol|el penol => El Peñol
+titiribi|titiribí => Titiribí
+caceres|cáceres => Cáceres
+santafe|santa fe => Santa Fe
+guayaquil|guayakil => Guayaquil
+ciudad del rio|ciudad del río => Ciudad del Río
+aeropuerto olaya herrera|olaya herrera aeropuerto => Aeropuerto Olaya Herrera (área)
+el velodromo|el velódromo => El Velódromo
+
+# ===== PELÍCULAS Y SERIES =====
+wenesdey|wednesday|merlina => Wednesday (Merlina)
+iti|etí|e ti|it i|iti la pelicula => E.T. (El Extraterrestre)
+star güars|estar guars|estarguars|starguars => Star Wars
+the gualkin did| walking det => The Walking Dead
+jari poter|hari poter|harry poter => Harry Potter
+el senor de los anillos|el señor de los anillos|lord of the rings => El Señor de los Anillos
+guerra de las galaxias => Star Wars
+los vengadores|avengers|avengerss => Avengers (Los Vengadores)
+hombre araña|spiderman|espaiderman|espaider man => Spider-Man
+batman|vatman => Batman
+superman|súper man|super man => Superman
+la casa de papel|casa de papel => La Casa de Papel
+stranger tings|stranger things|estranger tings => Stranger Things
+game of trons|game of thrones|geim of trons => Game of Thrones
+breaking bad|breiquin bad|breikin bad => Breaking Bad
+friends|frens|frienz => Friends
+the office|di ofis|de ofis => The Office
+los sinson|los simpson|los sinsons => Los Simpsons
+
+
+
+# ===== CANTANTES =====
+dadi yanki|dary yanki|dariyanki => Daddy Yankee
+guisin y yandel|wisin y yandel => Wisin & Yandel
+zaion y lenox => Zion & Lennox
+niki yan yanki|nicky yam|nikiyan => Nicky Jam
+yei balbin|jey balvin|yei valvin => J Balvin
+karolgí|carol gí => Karol G
+badboni|bad buni|vad bonni => Bad Bunny
+delagueto|de la gueto => De La Ghetto
+rau alejandro|rau Alejandro|RauAlejandro =>Rauw Alejandro
+feid|fei=> Feid
+coscuyuela|coscuguela =>Cosculluela
+ais kiub|aisqiub =>Ice Cube
+tu pac|twopac|tiupac =>2Pac
+fifticents|fifti cent|fifticem =>50 Cent
+
+
+# ===== EXTRAS FRECUENTES (SPANGLISH / CIUDADES) =====
+nuevayor|niu york|niu yorc|nuiyor => Nueva York
+miami|mayami|miai mi => Miami
+los anjeles|los ángeles|los angeless => Los Ángeles
+yutah|yu tá|iuta => Utah

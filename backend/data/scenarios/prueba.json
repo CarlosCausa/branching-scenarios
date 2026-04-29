@@ -1,0 +1,42 @@
+{
+  "id": "prueba",
+  "name": "Demo Branching",
+  "description": "Ejemplo mínimo",
+  "initialSceneId": "escena1",
+  "scenes": {
+    "escena1": {
+      "id": "escena1",
+      "title": "Nueva escena",
+      "media": {
+        "type": "video",
+        "assetId": "/uploads/75b19991-e837-4dc4-a70c-7ec96275d02f.mp4"
+      },
+      "prompt": "¿Qué haces?",
+      "choices": [
+        {
+          "id": "6a6d4ea5-1b3b-4f8e-b270-ee98c4e336c0",
+          "label": "Opción",
+          "nextSceneId": null,
+          "scoreDelta": 1,
+          "feedback": null
+        },
+        {
+          "id": "e62c48e3-2c04-47f7-b4fb-65de8bb62ace",
+          "label": "Opción",
+          "nextSceneId": null,
+          "scoreDelta": 3,
+          "feedback": null
+        },
+        {
+          "id": "928b502c-4858-4638-8f7f-03b68f8e98b5",
+          "label": "Opción",
+          "nextSceneId": null,
+          "scoreDelta": 5,
+          "feedback": null
+        }
+      ],
+      "end": false
+    }
+  },
+  "version": "0.1"
+}

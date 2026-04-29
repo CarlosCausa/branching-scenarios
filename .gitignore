@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / frontend
+node_modules/
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# Logs and local output
+logs/
+*.log
+out/
+_tmp/
+
+# Local/editor files
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated/runtime data
+backend/data/attempts.csv
+traduccion/_tmp/
+traduccion/out/
+
+# Uploaded media can be very large; keep only curated scenario assets.
+backend/uploads/*
+!backend/uploads/iracundo_*
